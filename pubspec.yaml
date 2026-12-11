@@ -1,0 +1,36 @@
+name: reminder_app
+description: 个人工作提醒便签 App，支持相对/绝对时间、前台横幅弹窗与后台通知。
+publish_to: 'none'
+version: 0.0.1+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # 本地数据库：存放提醒（V1 无需后端）
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  # 偏好设置：存弹窗位置、按钮文案等
+  shared_preferences: ^2.2.2
+  # 本地定时通知：关掉 App 也能准点提醒（升级到 23.x 修复 Android 17 定时注册 bug）
+  flutter_local_notifications: ^23.0.4
+  # 时区支持（定时通知需要，跟随 flutter_local_notifications 23.x）
+  timezone: ^0.11.2
+  # 轻量状态管理
+  provider: ^6.1.1
+  # 时间格式化
+  intl: ^0.18.1
+  # 侧滑操作：左滑露出删除按钮并停住（Dismissible 无法实现"停住"，只能滑走即消失）
+  flutter_slidable: ^3.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
