@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.reminder_app"
+    namespace = "com.tghost0.reminder"
     // flutter_local_notifications 23.x / androidx.core 1.19 要求以 API 37 编译
     // （本机已安装 android-37.0；targetSdk 保持不变，二者可独立设置）
     compileSdk = 37
@@ -43,7 +43,7 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.example.reminder_app"
+        applicationId = "com.tghost0.reminder"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

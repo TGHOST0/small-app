@@ -1,4 +1,4 @@
-package com.example.reminder_app
+package com.tghost0.reminder
 
 import android.app.NotificationManager
 import android.content.Context

@@ -1,5 +1,10 @@
 # small-app
 
+![Build APK](https://github.com/TGHOST0/small-app/actions/workflows/build-apk.yml/badge.svg)
+![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)
+![Flutter](https://img.shields.io/badge/Flutter-3.50.2-blue.svg)
+![Platform](https://img.shields.io/badge/platform-Android%20%7C%20iOS-lightgrey.svg)
+
 这是一个由 AI 开发的、面向手机端的 App 软件，主要功能为便签功能，并在设定的时间弹出提示。
 
 ## 应用信息
@@ -74,7 +79,50 @@ flutter run                     # 调试
 - **全屏提醒盖不住锁屏**：Android 14+ 需手动开启「全屏通知」权限
 - **屏幕亮着时只有顶部横幅**：Android 的设计，亮屏且正在使用设备时不抢占界面，灭屏/锁屏才全屏弹出
 
-## 开源许可
+## 反馈问题
+
+遇到 Bug、想要新功能，或者觉得哪里用着别扭，欢迎提 **Issue**：
+👉 https://github.com/TGHOST0/small-app/issues
+
+提之前可以先搜一下有没有重复的问题，附上手机型号、系统版本和复现步骤会快很多。
+
+## 贡献指南
+
+欢迎任何形式的贡献，包括提 Issue、提 PR、补文档、翻译界面。
+
+**本地开发**
+
+```bash
+git clone https://github.com/TGHOST0/small-app.git
+cd small-app
+flutter pub get
+flutter run
+```
+
+**提交前请确保**
+
+```bash
+flutter analyze --no-fatal-infos   # 静态检查通过
+flutter test                        # 测试通过（如有新增功能，请补上对应测试）
+```
+
+**代码风格**：遵循 Dart 官方规范，`dart format .` 格式化后再提交。
+
+**关于签名密钥**：`android/key.properties` 和 `*.jks` 已被 `.gitignore` 排除，
+密钥不会进仓库，请不要在 PR 里附带任何密钥文件。
+
+## 许可证
+
+本项目采用 **GNU General Public License v3.0（GPL-3.0）** 许可，完整条款见 [LICENSE](LICENSE) 文件。
+
+简单说：你可以自由使用、修改、分发本项目，但**基于本项目的衍生作品也必须以 GPL-3.0 开源**，
+并且要保留原作者的版权声明。如果你不想让衍生作品受此约束，请不要直接使用本项目代码。
+
+## 致谢
 
 本项目使用了 Flutter / Dart、sqflite、path、shared_preferences、flutter_local_notifications、
 flutter_slidable、timezone、intl、provider 等开源组件，各组件许可见其项目主页。
+
+特别感谢 [flutter_local_notifications](https://pub.dev/packages/flutter_local_notifications) 的作者，
+Android 17 上定时通知的问题正是他们升级到 23.x 后解决的。
+
