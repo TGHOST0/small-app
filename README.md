@@ -12,7 +12,7 @@
 | 项 | 值 |
 |---|---|
 | 应用名称 | 提醒便签 |
-| 包名 | com.example.reminder_app |
+| 包名 | com.tghost0.reminder |
 | 当前版本 | v0.0.1 |
 | 开发框架 | Flutter 3.x（Android / iOS 一套代码双端） |
 
