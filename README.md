@@ -59,30 +59,7 @@ flutter build apk --release     # 产物：build/app/outputs/flutter-apk/app-rel
 flutter run                     # 调试
 ```
 
-### 发布签名
 
-release 包的签名信息从 **`android/key.properties`** 读取，密钥库为 **`android/app/upload-keystore.jks`**
-（这两个文件都已被 `.gitignore` 排除，**不会提交到仓库**）。
-
-如果缺少这两个文件，构建会**自动回退到 debug 签名**，保证任何人 clone 后都能直接编译。
-
-首次生成自己的密钥库：
-
-```bash
-keytool -genkeypair -v -keystore android/app/upload-keystore.jks \
-  -keyalg RSA -keysize 2048 -validity 10000 -alias upload -storetype JKS
-```
-
-然后创建 `android/key.properties`：
-
-```properties
-storePassword=你的密码
-keyPassword=你的密码
-keyAlias=upload
-storeFile=upload-keystore.jks
-```
-
-> ⚠️ 密钥库一旦丢失，**将无法为已发布的应用发布更新**，请务必备份到安全的地方。
 
 ## 版本更新弹窗
 
